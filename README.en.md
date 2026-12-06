@@ -13,7 +13,7 @@ engine and marks the result as degraded.
 | Live demo | Not applicable — a local library and scripts, no hosted service; local mock demo in [`examples/dual-demo`](./examples/dual-demo) |
 | Interfaces | TypeScript library (`@phonehands/core` unified Action interface) · command-line scripts (environment doctor, remote topology) |
 | Licence | MIT ([LICENSE](LICENSE)) |
-| Languages | [简体中文](./README.md) · English |
+| Languages | [简体中文](./README.md) · English · [日本語](./README.ja.md) |
 | Contact | Security: [SECURITY.md](SECURITY.md) (private reporting) · Product: [vertciti.com](https://vertciti.com) |
 
 ![PhoneHands degradation demo: the API returns 403 and the Router switches to the device engine (8 s, real code path, local services + mock data)](https://raw.githubusercontent.com/HUIIIM/phonehands/main/docs/assets/phonehands-demo-v2.gif)
