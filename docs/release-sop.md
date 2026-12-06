@@ -35,3 +35,9 @@
 - 不把 commit message 直接当 changelog。
 - 没过测试门禁不打 tag。
 - 缺 `SPDX-License-Identifier: MIT` 头的文件不进 release。
+
+## PATCH／文档级即时发（MV1005 定版，2026-12-06）
+
+- 定版：PATCH 与文档级变更随合入即发，不等 minor 节奏窗；minor 仍每 2 周至多一版，MAJOR 按破坏性变更事件触发（发布节奏正本《release-cadence》§1 不动）。
+- 每版必备四件照过：CHANGELOG 条目、全量测试回读绿、品牌色机器门禁、上手链路复跑。文档级 PATCH 免全量测试回读一项，其余照旧；代码 PATCH 四件全过。
+- 与上文心跳规则的关系：心跳管 0.x 的版本叙事节奏，本节管 PATCH／文档面的即时发；两者冲突时以本节为准（MV1005 定版显名，弃 Pinky 无门禁高频面）。

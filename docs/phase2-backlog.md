@@ -51,3 +51,11 @@
   Red 不许自动进入。
 - 验收：三模式切换测试；Red 下 dispatch 被拒且有审计；无自动进 Red 的路径（代码审查）。
 - 依赖：P2-4（Red 复用 emergencyStop 的 teardown 语义）。
+
+## P2-9 Android 部署自诊断（Checkup）（MV1005 第 5 件，升格评估）
+
+- 状态：升格评估中，未立项实现；评估结论出来前不冒充已实现（ACCEPTANCE.md 登记为「升格评估中」）。
+- 底子：现行 `scripts/phonehands-doctor.sh`（只读诊断 node/npm/WDA 签名/隧道）。
+- 扩展面（Android 四项）：relay 连通、投屏授权状态、电池白名单状态、厂商自启动放行状态。
+- FAIL 项给修复指引，指到 docs/android-deploy.md「厂商分步向导」对应品牌节。
+- 适用面：仅 Android；iOS 走 Mac＋WDA 固定拓扑，无厂商管家概念，不适用。
