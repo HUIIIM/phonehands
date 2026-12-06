@@ -55,6 +55,14 @@ npm install && npm run build && npm test
 cd examples/dual-demo && npm test       # mock 降级演示，无需手机
 ```
 
+### 零风险试用（无手机先跑通）
+
+```bash
+cd examples/dual-demo && npm run demo -- --fake
+```
+
+`--fake` 即模拟设备：无真机、无账号，两部模拟手机跑通全流程（API 引擎读、设备引擎写、API 403 后自动降级接管）。跑通标志＝末尾 RESULT 行＋统一 envelope 输出。细节见 [examples/dual-demo](./examples/dual-demo)。
+
 ### 前置条件
 
 | 条件 | 要求 |

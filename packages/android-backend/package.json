@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "ws": "8.22.0"
+    "ws": "8.23.1"
   },
   "description": "Wireless-first Android device engine: phone dials out over WebSocket, agent serves actions (tap/swipe/screenshot/launch/observe)",
   "devDependencies": {
