@@ -11,7 +11,7 @@
 | 在线演示 | 不适用：本地库与脚本，没有托管服务；本地 mock 演示见 [`examples/dual-demo`](./examples/dual-demo) |
 | 接口 | TypeScript 库（`@phonehands/core` 统一 Action 接口）· 命令行脚本（环境体检、远程拓扑） |
 | 许可证 | MIT（[LICENSE](LICENSE)） |
-| 语言 | 简体中文 · [English](./README.en.md) |
+| 语言 | 简体中文 · [English](./README.en.md) · [日本語](./README.ja.md) |
 | 联系 | 安全：[SECURITY.md](SECURITY.md)（私密报告） · 产品：[vertciti.com](https://vertciti.com) |
 
 ![PhoneHands 降级演示：API 返回 403 后 Router 切到设备引擎（8 秒，真实代码链路、本地服务 + mock 数据录制）](https://raw.githubusercontent.com/HUIIIM/phonehands/main/docs/assets/phonehands-demo-v2.gif)
