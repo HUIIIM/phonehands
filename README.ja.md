@@ -55,6 +55,15 @@ npm install && npm run build && npm test
 cd examples/dual-demo && npm test       # モック劣化デモ、スマートフォン不要
 ```
 
+**ゼロリスクで試す（モックデータ、認証情報不要）**：完全な劣化デモはスマートフォンもアカウントもなしにローカルで実行できます：
+
+```bash
+node examples/dual-demo/dist/dual-demo.js --fake
+# または： cd examples/dual-demo && npm test
+```
+
+本番相当の証跡（実機でのゲート 4b リテスト）はハードウェア待ちであり、モック結果を実機結果として提示することはありません。
+
 ### 前提条件
 
 | 用途 | 要件 |
