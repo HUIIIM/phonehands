@@ -14,7 +14,8 @@
 // Contract (mirrors packages/core README):
 //   envelope = { ok, backend: "api" | "device", latency_ms, degraded, evidence }
 //
-// Run:   node dual-demo.ts
+// Run:   node dual-demo.ts --fake   (--fake = simulated devices; the zero-risk
+//        trial entry, MV1005. This demo is mock-only, so --fake is its only mode.)
 // Test:  node --test dual-demo.test.ts
 
 import { pathToFileURL } from "node:url";
@@ -434,6 +435,16 @@ const isMain = ((): boolean => {
 })();
 
 if (isMain) {
+  // --fake is the named zero-risk trial entry (MV1005): simulated devices
+  // only. The demo is mock-only by construction, so --fake is accepted
+  // explicitly and any other flag is refused loudly instead of ignored.
+  const unknown = process.argv.slice(2).filter((a) => a !== "--fake");
+  if (unknown.length > 0) {
+    console.error(
+      `unknown argument(s): ${unknown.join(" ")} — usage: node dual-demo.ts [--fake]`,
+    );
+    process.exit(2);
+  }
   runDemo().catch((err: unknown) => {
     console.error("demo failed:", err);
     process.exit(1);
