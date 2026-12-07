@@ -13,11 +13,12 @@
 | phonehands-social-preview.png | 1280x640（2:1） | 设计渲染 | 由 phonehands-social-preview.svg 渲染（2026-11-03 重渲染：许可证改 MIT），回读主色：#FFFFFF 92.2% / #000000 3.4% / #FF4713 1.3% | 仓库 social preview 备图（O2：发布波次于仓库设置中实际启用） |
 | phonehands-demo-v2.gif | 640x360，64 帧，8.01s | 真实捕获 | 真实代码链路实录（本地服务 + mock 数据，README 图注已明示 mock 口径）：API 403 后 Router 切设备引擎；时长 8.01s 于 2026-10-21 逐帧复核，与图注「8 秒剪辑版」一致 | README 演示节（双语版均引用） |
 | phonehands-demo-v1.gif | 640x360，168 帧，14.0s | 真实捕获 | 同链路早期剪辑版；现行双语 README 未引用，保留登记 | —（未引用） |
-| phonehands-hero.png | 2048x1152 | 设计渲染（历史件） | 标准前旧素材，主色近黑藏青系（#03070A 等，非令牌）；现行双语 README 未引用，保留登记、不作展示面 | —（未引用） |
+| phonehands-hero.svg | 2048x1152（画布） | 设计源（O9） | 手写 SVG（2026-12-07，#28 设计路线重做，非 diffusion），色值只取令牌 #000000/#FFFFFF/#3F3F3F/#6B6B6B/#DEDEDE/#FF4713，字体为令牌栈；版式：标题 + 双引擎路由示意（403 降级路径为唯一橙色强调） | phonehands-hero.png 的源 |
+| phonehands-hero.png | 2048x1152 | 设计渲染 | 由 phonehands-hero.svg 渲染（Chromium + Nunito Sans 自托管字体）；PIL 全像素回读：灰阶 98.9% / 橙 1.06% / 蓝青 0.00% / 绿 0.00%；主色 #FFFFFF 92.9% / #000000 3.6% / #FF4713 0.9% / #3F3F3F 0.4%（旧件蓝青 51.7%，见 #28） | —（未引用） |
 
 ## DNA 采样（G12，2026-10-21 复核）
 
-- 三件设计源 SVG 色值普查：只出现 #FF4713、#3F3F3F、#FFFFFF、#DEDEDE、#6B6B6B、#000000，100% 落在品牌包 v1.0 令牌表内；字体为令牌栈 `"Nunito Sans","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif`；圆角 = none。
+- 设计源 SVG 色值普查（2026-12-07 起含 phonehands-hero.svg 共四件）：只出现 #FF4713、#3F3F3F、#FFFFFF、#DEDEDE、#6B6B6B、#000000，100% 落在品牌包 v1.0 令牌表内；字体为令牌栈 `"Nunito Sans","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif`；圆角 = none。
 - 横幅状态行（「Phase 1 · mock-verified」）为真实状态文字，未用验证绿作装饰。
 
 ## 私有仓加审（标准第 11 节，2026-10-21）
