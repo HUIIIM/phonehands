@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1152" viewBox="0 0 2048 1152">
+<rect width="2048" height="1152" fill="#FFFFFF"/>
+<rect x="0" y="0" width="16" height="1152" fill="#FF4713"/>
+<g font-family="'Nunito Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+<text x="128" y="176" font-size="28" font-weight="700" letter-spacing="6" fill="#FF4713">VERTCITI · PHONE-AGENT FRAMEWORK</text>
+<text x="122" y="360" font-size="168" font-weight="900" letter-spacing="-5" fill="#000000">PhoneHands</text>
+<text x="128" y="452" font-size="44" font-weight="400" fill="#3F3F3F">Two hands for your agent — one speaks API (fast),</text>
+<text x="128" y="512" font-size="44" font-weight="400" fill="#3F3F3F">one taps glass (real). If the API dies, the task still ships.</text>
+</g>
+<line x1="128" y1="600" x2="1920" y2="600" stroke="#DEDEDE" stroke-width="2"/>
+<!-- schematic: agent -> router -> two engines -->
+<g font-family="'Nunito Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" fill="none" stroke="#000000" stroke-width="3">
+<rect x="128" y="736" width="360" height="200"/>
+<rect x="704" y="736" width="400" height="200" stroke-width="5"/>
+<rect x="1376" y="672" width="544" height="136"/>
+<rect x="1376" y="864" width="544" height="136"/>
+<line x1="488" y1="836" x2="704" y2="836"/>
+<polyline points="1104,836 1240,836 1240,740 1376,740"/>
+<polyline points="1240,836 1240,932 1376,932" stroke="#FF4713" stroke-width="5"/>
+<polygon points="688,826 704,836 688,846" fill="#000000"/>
+<polygon points="1360,730 1376,740 1360,750" fill="#000000"/>
+<polygon points="1354,920 1376,932 1354,944" fill="#FF4713" stroke="#FF4713"/>
+</g>
+<g font-family="'Nunito Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" stroke="none">
+<text x="160" y="824" font-size="24" font-weight="700" letter-spacing="4" fill="#6B6B6B">CALLER</text>
+<text x="160" y="884" font-size="48" font-weight="800" fill="#000000">Your agent</text>
+<text x="736" y="824" font-size="24" font-weight="700" letter-spacing="4" fill="#6B6B6B">ROUTER</text>
+<text x="736" y="884" font-size="48" font-weight="800" fill="#000000">Auto-degrade</text>
+<text x="1408" y="728" font-size="22" font-weight="700" letter-spacing="4" fill="#6B6B6B">ENGINE 1 · API</text>
+<text x="1408" y="784" font-size="40" font-weight="800" fill="#000000">Speaks API — fast</text>
+<text x="1408" y="920" font-size="22" font-weight="700" letter-spacing="4" fill="#6B6B6B">ENGINE 2 · DEVICE</text>
+<text x="1408" y="976" font-size="40" font-weight="800" fill="#000000">Taps glass — real</text>
+<text x="1124" y="1000" font-size="26" font-weight="700" fill="#000000">API 403 → device</text>
+</g>
+<g font-family="'Nunito Sans','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="28" font-weight="600" fill="#6B6B6B">
+<text x="128" y="1088">Dual-engine + Router auto-degrade</text>
+<text x="604" y="1088">·</text>
+<text x="636" y="1088">Phase 1 · mock-verified</text>
+<text x="948" y="1088">·</text>
+<text x="980" y="1088">MIT</text>
+</g>
+</svg>
