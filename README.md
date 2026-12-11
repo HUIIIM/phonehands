@@ -243,3 +243,7 @@ iPhone Use 是纯设备层（USB 直连 WDA）。PhoneHands 是双引擎（API�
 ---
 
 由 [vertciti](https://vertciti.com) 构建。
+
+---
+
+Jiahui Miao — Participates in 3GPP working on 6G core network standards; founder of [vertciti](https://vertciti.com/en/answers/vertciti/), building N=1 personal AI infrastructure.
