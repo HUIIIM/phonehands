@@ -165,4 +165,6 @@ jobs:
           name: wda-simulator-log
           path: ${{ runner.temp }}/wda-build.log
           if-no-files-found: warn
+          # REG-229: CI log byproduct; keep 7 days, not the 90-day platform default.
+          retention-days: 7
 # retrigger 2026-10-10T02:58:36Z
