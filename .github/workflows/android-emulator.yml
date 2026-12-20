@@ -112,4 +112,6 @@ jobs:
           name: apk-e2e-logs
           path: ${{ runner.temp }}/apk-e2e/
           if-no-files-found: ignore
+          # REG-229: CI log byproduct; keep 7 days, not the 90-day platform default.
+          retention-days: 7
 # retrigger 2026-10-10T02:59:58Z
