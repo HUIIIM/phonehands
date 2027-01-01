@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 # Secret scan and dependency review (STANDARDS SEC-1/4).
 # CodeQL (SEC-3) runs as GitHub's default setup. Do not add a CodeQL job here: default setup
 # rejects its results, and GitHub disables the whole workflow file that contains one.
