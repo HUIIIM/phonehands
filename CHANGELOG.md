@@ -10,6 +10,8 @@
 ## v0.1.0（未发布）
 
 **改了什么**
+- 恢复密钥扫描与依赖审查（2026-12-31）：启用 GitHub 的 CodeQL 默认配置后，`security.yml` 整个被停用，同文件里的 TruffleHog 与 dependency-review 也停了。两项移到新的 `supply-chain.yml`；CodeQL 改由默认配置跑。
+- `ws` 8.23.1 → 8.23.4（2026-12-31）：修掉四条拒绝服务公告（GHSA-rx28-c24h-x234 等，`npm audit` 高危）。Android relay 用它收 WebSocket。
 - 品牌色复验（2026-12-07，#28）：`docs/assets/phonehands-hero.png` 走设计路线重做（手写 SVG 源 `phonehands-hero.svg`，非 diffusion），版式为标题＋双引擎路由示意。旧件蓝青 51.7%、灰阶 1.8%；新件 PIL 全像素回读灰阶 98.9%、橙 1.06%、蓝青 0%。素材清单同步登记。
 - 许可证全面改为 MIT（2026-11-03）：落实 10-31 的 BSL 1.1 → MIT 裁决。所有文件头改为 `SPDX-License-Identifier: MIT`，README / THIRD_PARTY_NOTICES / SKILL / PR 模板 / 运营文档 / 横幅 SVG 的许可证表述同步，`package.json` 的 `license` 字段改为 `"MIT"`；core 的头检查测试由"必须 BUSL、禁止 MIT"改为"必须 MIT、不得残留 BUSL"。注明日期的历史自检快照保留原文，并加了历史说明。
 - 工程标准补齐（2026-11-03，#7）：新增 `.editorconfig`、`.env.example`、`dependabot.yml`（github-actions / npm / gradle）、`security.yml`（TruffleHog 密钥扫描、CodeQL、dependency-review）、`scorecard.yml`（OpenSSF Scorecard）、`.pre-commit-config.yaml`；CI 加 Biome lint（遇 error 阻断，并顺手修掉 4 个 error）；新增 `docs/PRODUCT.md`；README 内嵌真实降级录屏。审计分 67.2 C → 98.5 S（本地按 `audit.py` 实测）。

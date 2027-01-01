@@ -1,5 +1,8 @@
-# Supply-chain and code security gates (STANDARDS SEC-1/3/4).
-name: security
+# SPDX-License-Identifier: MIT
+# Secret scan and dependency review (STANDARDS SEC-1/4).
+# CodeQL (SEC-3) runs as GitHub's default setup. Do not add a CodeQL job here: default setup
+# rejects its results, and GitHub disables the whole workflow file that contains one.
+name: supply-chain
 
 on:
   push:
@@ -23,27 +26,6 @@ jobs:
       - uses: trufflesecurity/trufflehog@ea68ca03c865c5f324e86e849ced20ed3cf9dbbb # v3.99.8
         with:
           extra_args: --results=verified,unknown --exclude-paths=trufflehog-exclude-paths.txt
-
-  codeql:
-    name: codeql (${{ matrix.language }})
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    permissions:
-      contents: read
-      security-events: write
-    strategy:
-      fail-fast: false
-      matrix:
-        language: [javascript-typescript, actions]
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: github/codeql-action/init@1fc58d04a4d4374f921bdac573c3811c240f9c26 # v4.39.2
-        with:
-          languages: ${{ matrix.language }}
-          build-mode: none
-      - uses: github/codeql-action/analyze@1fc58d04a4d4374f921bdac573c3811c240f9c26 # v4.39.2
-        with:
-          category: /language:${{ matrix.language }}
 
   dependency-review:
     if: github.event_name == 'pull_request'
